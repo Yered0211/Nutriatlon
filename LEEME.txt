@@ -1,0 +1,16 @@
+NUTRIATLÓN · PÁGINA WEB
+=======================
+
+CONTENIDO
+- index.html  -> la página completa en un solo archivo (imágenes y letras ya van adentro). Ábrela con doble clic.
+
+1) ENLACE DE WHATSAPP
+Todos los botones verdes llevan a: https://wa.me/message/CF56FERGRIOZK1
+Si algún día cambia tu enlace, abre index.html con un editor de texto, busca
+"wa.me/message/CF56FERGRIOZK1" y reemplázalo en todos los lugares donde aparece.
+
+2) PUBLICARLA GRATIS
+Opción fácil: entra a https://app.netlify.com/drop y arrastra la carpeta "nutriatlon-web" completa.
+Te da un enlace que puedes mandar por WhatsApp o poner en tu Instagram.
+
+Puedes arrastrar la carpeta o solo el archivo index.html: ya no depende de otros archivos.
